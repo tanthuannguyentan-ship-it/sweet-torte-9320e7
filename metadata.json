@@ -1,0 +1,6 @@
+{
+  "name": "Bàn Cờ Vua",
+  "description": "Bàn cờ vua chiến thuật 8×20, giải đố triệu hồi quân cờ, đấu Bot thông minh và kết nối chơi trực tuyến Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
